@@ -12,7 +12,7 @@ const I18N = {
     "nav.skip": "Ugrás a tartalomra",
     "nav.filming": "Szolgáltatásaink",
     "nav.svc.pm": "Űripari projektmenedzsment",
-    "nav.svc.ads": "Space advertising",
+    "nav.svc.ads": "Űrreklám",
     "nav.projects": "Projektek",
     "nav.about": "Rólunk",
     "nav.contact": "Kapcsolat",
