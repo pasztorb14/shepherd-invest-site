@@ -6,11 +6,11 @@ const CONFIG = {
 
 const I18N = {
   hu: {
-    "meta.title": "Shepherd Invest | Sztratoszférikus felvételek és holdi projektek",
+    "meta.title": "Shepherd Invest | Űripari projektmenedzsment és sztratoszférikus felvételek",
     "meta.description":
-      "A Shepherd Invest Kft. magyar cég Győrből. Exkluzív sztratoszférikus filmeket készítünk partnereinkkel, és a SmallStep. holdi kolónia-kalkulátoron dolgozunk.",
+      "A Shepherd Invest Kft. magyar cég Győrből. Űripari projektmenedzsmentet vállalunk az európai űripari szabványok szerint, exkluzív sztratoszférikus filmeket készítünk partnereinkkel, és a SmallStep. holdi kolónia-kalkulátoron dolgozunk.",
     "nav.skip": "Ugrás a tartalomra",
-    "nav.filming": "Szolgáltatásunk",
+    "nav.filming": "Szolgáltatásaink",
     "nav.projects": "Projektek",
     "nav.about": "Rólunk",
     "nav.contact": "Kapcsolat",
@@ -21,6 +21,44 @@ const I18N = {
     "hero.cta1": "Felvételeink",
     "hero.cta2": "A SmallStep.",
     "foot.illu": "A háttérkép illusztráció.",
+    "pm.kicker": "Szolgáltatás",
+    "pm.title": "Űripari projektmenedzsment",
+    "pm.sub": "Space Project Management",
+    "pm.lead": "Az ötlettől a sikeres átadásig, az európai űripari szabványok szerint.",
+    "pm.body":
+      "Egy űripari projekt sikere nemcsak a mérnöki munkán múlik. Az ESA és az európai partnerek szigorú rendet várnak el: pontosan meghatározott projektfázisokat, felülvizsgálati mérföldköveket, dokumentációt és kockázatkezelést. Mi ezt a terhet vesszük le a csapatodról, hogy a mérnökeid azzal foglalkozhassanak, amihez a legjobban értenek.",
+    "pm.offer.h": "Amit kínálunk",
+    "pm.o1.t": "Projekttervezés az ECSS szerint.",
+    "pm.o1.x":
+      "Az ESA projektmenedzsment-szabványai (ECSS-M) alapján felépítjük a projekt fázisait, a munkalebontást, az ütemtervet és a mérföldköveket.",
+    "pm.o2.t": "Gyártók és beszállítók felkutatása.",
+    "pm.o2.x":
+      "Ipari kapcsolatainkra építve megtaláljuk a megfelelő gyártókat, alvállalkozókat és beszállítókat, bekérjük és összevetjük az ajánlataikat, és tartjuk velük a kapcsolatot a projekt végéig.",
+    "pm.o3.t": "Projektvezetés és koordináció.",
+    "pm.o3.x":
+      "Összefogjuk a partnereket, az alvállalkozókat és a megrendelővel való kapcsolattartást, és figyelünk a határidőkre és a költségekre.",
+    "pm.o4.t": "Kockázat- és változáskezelés.",
+    "pm.o4.x":
+      "Felmérjük és nyomon követjük a kockázatokat, kezeljük a konfigurációt és a változásokat, hogy ne érjen meglepetés a projekt vége felé.",
+    "pm.why.h": "Miért velünk?",
+    "pm.w1":
+      "Több mint 10 év valós projektvezetési tapasztalat ipari és építőipari projektekben, cégvezetőként és projektmenedzserként, határidővel, költségkerettel és felelősséggel.",
+    "pm.w2":
+      "Széles hazai ipari kapcsolatrendszer a fémipartól az építőiparig, így gyorsan megtaláljuk a megfelelő gyártót vagy partnert.",
+    "pm.w3":
+      "Az ECSS európai űripari szabványokra és a nemzetközi PMI szakmai irányelveire épülő módszertan.",
+    "pm.w4":
+      "Rugalmasan dolgozunk: vállalunk teljes projektvezetést, de részmunkaidős vagy eseti támogatást is.",
+    "pm.w5": "Magyarul és angolul is értjük a mérnököt, a beszállítót és a nemzetközi partnert.",
+    "pm.who.h": "Kiknek ajánljuk?",
+    "pm.who.x":
+      "Mindenkinek, akinek űripari projektje van, a startupoktól a nagyvállalatokig. Egy induló cégnek teljes projektvezetést adhatunk. Egy nagyobb szervezetet tehermentesíthetünk egy-egy projektnél vagy munkacsomagnál, beszállítók felkutatásával, vagy ha átmenetileg kapacitás kell. Egyetemi és kutatócsoportoknak, valamint sztratoszférikus és más kísérleti projekteknek is szívesen segítünk.",
+    "pm.how.h": "Hogyan dolgozunk?",
+    "pm.s1": "Egy kötetlen első beszélgetésen megismerjük a projektet.",
+    "pm.s2": "Felmérjük, hol tart, és mire van szükség.",
+    "pm.s3": "Személyre szabott ajánlatot adunk.",
+    "pm.s4": "Végigvisszük a projektet, vagy csak azt a részét, ahol segítség kell.",
+    "pm.cta": "Van egy űripari ötleted vagy projekted? Beszéljünk róla!",
     "film.kicker": "Szolgáltatás",
     "film.title": "Sztratoszférikus felvételek",
     "film.lead":
@@ -53,7 +91,7 @@ const I18N = {
     "contact.kicker": "Írj nekünk",
     "contact.title": "Kapcsolat",
     "contact.lead":
-      "Ha felvételek iránt érdeklődsz, vagy a SmallStep.-ről kérdeznél, írj vagy hívj. Az űrlap a saját leveleződet nyitja meg.",
+      "Ha űripari projektmenedzsment vagy felvételek iránt érdeklődsz, vagy a SmallStep.-ről kérdeznél, írj vagy hívj. Az űrlap a saját leveleződet nyitja meg.",
     "form.name": "Név",
     "form.email": "E-mail",
     "form.phone": "Telefon (nem kötelező)",
@@ -62,6 +100,7 @@ const I18N = {
     "form.send": "Ajánlatot kérek",
     "form.hint": "A küldés a leveleződet nyitja meg, előre kitöltött tárggyal és szöveggel.",
     "form.select": "Válassz…",
+    "form.s.pm": "Űripari projektmenedzsment",
     "form.s.corporate": "Céges reklámfilm",
     "form.s.surprise": "Exkluzív meglepetés",
     "form.s.other": "Egyéb",
@@ -79,11 +118,11 @@ const I18N = {
     "nf.cta": "Vissza a főoldalra",
   },
   en: {
-    "meta.title": "Shepherd Invest | Stratospheric films and lunar projects",
+    "meta.title": "Shepherd Invest | Space project management and stratospheric films",
     "meta.description":
-      "Shepherd Invest Kft. is a Hungarian company based in Győr. We create exclusive stratospheric films with our partners, and we are building the SmallStep. lunar colony calculator.",
+      "Shepherd Invest Kft. is a Hungarian company based in Győr. We take on space project management to European space-industry standards, we create exclusive stratospheric films with our partners, and we are building the SmallStep. lunar colony calculator.",
     "nav.skip": "Skip to content",
-    "nav.filming": "Our service",
+    "nav.filming": "Our services",
     "nav.projects": "Projects",
     "nav.about": "About",
     "nav.contact": "Contact",
@@ -94,6 +133,43 @@ const I18N = {
     "hero.cta1": "Our films",
     "hero.cta2": "SmallStep.",
     "foot.illu": "Background image is an illustration.",
+    "pm.kicker": "Service",
+    "pm.title": "Space Project Management",
+    "pm.sub": "Űripari projektmenedzsment",
+    "pm.lead": "From the idea to a successful handover, to European space-industry standards.",
+    "pm.body":
+      "The success of a space project does not rest on the engineering alone. ESA and European partners expect a strict order: clearly defined project phases, review milestones, documentation and risk management. We take that burden off your team, so your engineers can focus on what they do best.",
+    "pm.offer.h": "What we offer",
+    "pm.o1.t": "Project planning to ECSS.",
+    "pm.o1.x":
+      "Using ESA's project-management standards (ECSS-M), we set up the project phases, the work breakdown, the schedule and the milestones.",
+    "pm.o2.t": "Finding manufacturers and suppliers.",
+    "pm.o2.x":
+      "Drawing on our industrial contacts, we find the right manufacturers, subcontractors and suppliers, request and compare their quotes, and stay in touch with them until the end of the project.",
+    "pm.o3.t": "Project leadership and coordination.",
+    "pm.o3.x":
+      "We coordinate the partners, the subcontractors and communication with the customer, and we keep an eye on deadlines and costs.",
+    "pm.o4.t": "Risk and change management.",
+    "pm.o4.x":
+      "We assess and track the risks, and we manage configuration and changes, so nothing comes as a surprise toward the end of the project.",
+    "pm.why.h": "Why us?",
+    "pm.w1":
+      "More than 10 years of real project-leadership experience in industrial and construction projects, as a company director and as a project manager, with deadlines, a budget and responsibility.",
+    "pm.w2":
+      "A wide network of domestic industrial contacts, from metalworking to construction, so we can quickly find the right manufacturer or partner.",
+    "pm.w3":
+      "A method built on the European ECSS space-industry standards and the international PMI professional guidelines.",
+    "pm.w4": "We work flexibly: we take on full project leadership, and also part-time or occasional support.",
+    "pm.w5": "In Hungarian and in English, we understand the engineer, the supplier and the international partner.",
+    "pm.who.h": "Who is it for?",
+    "pm.who.x":
+      "Anyone with a space project, from startups to large companies. For a young company we can provide full project leadership. We can take the load off a larger organisation on a given project or work package, by finding suppliers, or when extra capacity is needed for a while. We are also glad to help university and research groups, and stratospheric and other experimental projects.",
+    "pm.how.h": "How we work",
+    "pm.s1": "In an informal first conversation we get to know the project.",
+    "pm.s2": "We assess where it stands, and what is needed.",
+    "pm.s3": "We give you a tailored quote.",
+    "pm.s4": "We carry the project through, or only the part where help is needed.",
+    "pm.cta": "Have a space idea or project? Let's talk about it.",
     "film.kicker": "Service",
     "film.title": "Filming in the stratosphere",
     "film.lead":
@@ -126,7 +202,7 @@ const I18N = {
     "contact.kicker": "Write to us",
     "contact.title": "Contact",
     "contact.lead":
-      "If you are interested in a film, or you have a question about SmallStep., write or call. The form opens your own email app.",
+      "If you are interested in space project management or a film, or you have a question about SmallStep., write or call. The form opens your own email app.",
     "form.name": "Name",
     "form.email": "Email",
     "form.phone": "Phone (optional)",
@@ -135,6 +211,7 @@ const I18N = {
     "form.send": "Request a quote",
     "form.hint": "Submit opens your email app, with the subject and message already filled in.",
     "form.select": "Please choose…",
+    "form.s.pm": "Space project management",
     "form.s.corporate": "Corporate film",
     "form.s.surprise": "Exclusive surprise",
     "form.s.other": "Other",
