@@ -11,6 +11,8 @@ const I18N = {
       "A Shepherd Invest Kft. magyar cég Győrből. Űripari projektmenedzsmentet vállalunk az európai űripari szabványok szerint, exkluzív sztratoszférikus filmeket készítünk partnereinkkel, és a SmallStep. holdi kolónia-kalkulátoron dolgozunk.",
     "nav.skip": "Ugrás a tartalomra",
     "nav.filming": "Szolgáltatásaink",
+    "nav.svc.pm": "Űripari projektmenedzsment",
+    "nav.svc.ads": "Space advertising",
     "nav.projects": "Projektek",
     "nav.about": "Rólunk",
     "nav.contact": "Kapcsolat",
@@ -42,7 +44,7 @@ const I18N = {
       "Felmérjük és nyomon követjük a kockázatokat, kezeljük a konfigurációt és a változásokat, hogy ne érjen meglepetés a projekt vége felé.",
     "pm.why.h": "Miért velünk?",
     "pm.w1":
-      "Több mint 10 év valós projektvezetési tapasztalat ipari és építőipari projektekben, cégvezetőként és projektmenedzserként, határidővel, költségkerettel és felelősséggel.",
+      "Több mint 10 év valós projektvezetési tapasztalat ipari és építőipari projektekben, határidővel, költségkerettel és felelősséggel.",
     "pm.w2":
       "Széles hazai ipari kapcsolatrendszer a fémipartól az építőiparig, így gyorsan megtaláljuk a megfelelő gyártót vagy partnert.",
     "pm.w3":
@@ -123,6 +125,8 @@ const I18N = {
       "Shepherd Invest Kft. is a Hungarian company based in Győr. We take on space project management to European space-industry standards, we create exclusive stratospheric films with our partners, and we are building the SmallStep. lunar colony calculator.",
     "nav.skip": "Skip to content",
     "nav.filming": "Our services",
+    "nav.svc.pm": "Space Project Management",
+    "nav.svc.ads": "Space advertising",
     "nav.projects": "Projects",
     "nav.about": "About",
     "nav.contact": "Contact",
@@ -154,7 +158,7 @@ const I18N = {
       "We assess and track the risks, and we manage configuration and changes, so nothing comes as a surprise toward the end of the project.",
     "pm.why.h": "Why us?",
     "pm.w1":
-      "More than 10 years of real project-leadership experience in industrial and construction projects, as a company director and as a project manager, with deadlines, a budget and responsibility.",
+      "More than 10 years of real project-leadership experience in industrial and construction projects, with deadlines, a budget and responsibility.",
     "pm.w2":
       "A wide network of domestic industrial contacts, from metalworking to construction, so we can quickly find the right manufacturer or partner.",
     "pm.w3":
@@ -294,15 +298,38 @@ function initNav() {
   const header = document.querySelector(".header");
   const toggle = document.querySelector(".nav-toggle");
   if (!toggle || !header) return;
+  const drop = header.querySelector(".nav-drop");
+  const parent = header.querySelector(".nav-parent");
+  const mobile = window.matchMedia("(max-width: 900px)");
+
+  function closeMenu() {
+    header.classList.remove("is-open");
+    toggle.setAttribute("aria-expanded", "false");
+    if (drop) drop.classList.remove("is-open");
+    if (parent) parent.setAttribute("aria-expanded", "false");
+  }
+
   toggle.addEventListener("click", () => {
     const open = header.classList.toggle("is-open");
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    if (!open) {
+      if (drop) drop.classList.remove("is-open");
+      if (parent) parent.setAttribute("aria-expanded", "false");
+    }
   });
-  header.querySelectorAll(".nav a").forEach((a) => {
-    a.addEventListener("click", () => {
-      header.classList.remove("is-open");
-      toggle.setAttribute("aria-expanded", "false");
+
+  if (parent && drop) {
+    parent.addEventListener("click", (e) => {
+      if (!mobile.matches) return;
+      e.preventDefault();
+      const open = drop.classList.toggle("is-open");
+      parent.setAttribute("aria-expanded", open ? "true" : "false");
     });
+  }
+
+  header.querySelectorAll(".nav a").forEach((a) => {
+    if (a.classList.contains("nav-parent")) return;
+    a.addEventListener("click", closeMenu);
   });
 }
 
