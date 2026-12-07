@@ -25,7 +25,6 @@ const I18N = {
     "foot.illu": "A háttérkép illusztráció.",
     "pm.kicker": "Szolgáltatás",
     "pm.title": "Űripari projektmenedzsment",
-    "pm.sub": "Space Project Management",
     "pm.lead": "Az ötlettől a sikeres átadásig, az európai űripari szabványok szerint.",
     "pm.body":
       "Egy űripari projekt sikere nemcsak a mérnöki munkán múlik. Az ESA és az európai partnerek szigorú rendet várnak el: pontosan meghatározott projektfázisokat, felülvizsgálati mérföldköveket, dokumentációt és kockázatkezelést. Mi ezt a terhet vesszük le a csapatodról, hogy a mérnökeid azzal foglalkozhassanak, amihez a legjobban értenek.",
@@ -139,7 +138,6 @@ const I18N = {
     "foot.illu": "Background image is an illustration.",
     "pm.kicker": "Service",
     "pm.title": "Space Project Management",
-    "pm.sub": "Űripari projektmenedzsment",
     "pm.lead": "From the idea to a successful handover, to European space-industry standards.",
     "pm.body":
       "The success of a space project does not rest on the engineering alone. ESA and European partners expect a strict order: clearly defined project phases, review milestones, documentation and risk management. We take that burden off your team, so your engineers can focus on what they do best.",
