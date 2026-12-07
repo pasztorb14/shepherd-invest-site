@@ -319,11 +319,19 @@ function initNav() {
   });
 
   if (parent && drop) {
+    const setExpanded = (open) => parent.setAttribute("aria-expanded", open ? "true" : "false");
     parent.addEventListener("click", (e) => {
       if (!mobile.matches) return;
       e.preventDefault();
       const open = drop.classList.toggle("is-open");
-      parent.setAttribute("aria-expanded", open ? "true" : "false");
+      setExpanded(open);
+    });
+    drop.addEventListener("mouseenter", () => { if (!mobile.matches) setExpanded(true); });
+    drop.addEventListener("mouseleave", () => { if (!mobile.matches) setExpanded(false); });
+    drop.addEventListener("focusin", () => { if (!mobile.matches) setExpanded(true); });
+    drop.addEventListener("focusout", (e) => {
+      if (mobile.matches) return;
+      if (!drop.contains(e.relatedTarget)) setExpanded(false);
     });
   }
 

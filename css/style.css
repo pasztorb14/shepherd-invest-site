@@ -833,10 +833,13 @@ textarea { resize: vertical; min-height: 8rem; }
     border-bottom: 1px solid var(--line);
   }
   .nav-drop { width: 100%; }
-  .nav-parent {
+  .nav-drop > .nav-parent {
+    display: flex;
     width: 100%;
+    align-items: center;
     justify-content: flex-start;
   }
+  .nav-parent::after { display: block; }
   .nav-drop:hover > .nav-sub,
   .nav-drop:focus-within > .nav-sub { display: none; }
   .nav-drop.is-open > .nav-sub { display: block; }
